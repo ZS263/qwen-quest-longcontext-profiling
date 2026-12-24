@@ -1,0 +1,27 @@
+{
+  "data.zip": {
+    "url": "https://huggingface.co/datasets/zai-org/LongBench/resolve/5e628be450b7e67fb7ae6e201bd6d8f7056f7672/data.zip",
+    "sha256": "cb45b11a4133c6bc1d6a44b0f8e701335ff1e543195db1103472e575857f7f64",
+    "bytes": 113932529
+  },
+  "dataset2maxlen.json": {
+    "url": "https://raw.githubusercontent.com/THUDM/LongBench/main/LongBench/config/dataset2maxlen.json",
+    "sha256": "72966b3c0933e214591637fb085798c5e687ebff4ddaab5d99bbc31120532022",
+    "bytes": 459
+  },
+  "dataset2prompt.json": {
+    "url": "https://raw.githubusercontent.com/THUDM/LongBench/main/LongBench/config/dataset2prompt.json",
+    "sha256": "56d22ad4f382169c2b8a11ff4c982a4a1bea096c8152b0f0b85b64686b157c30",
+    "bytes": 5437
+  },
+  "eval.py": {
+    "url": "https://raw.githubusercontent.com/THUDM/LongBench/main/LongBench/eval.py",
+    "sha256": "1a3acfc25d9b053e9bb75c479f7e385d0cb9989f0f7115346b7d632655967721",
+    "bytes": 3776
+  },
+  "metrics.py": {
+    "url": "https://raw.githubusercontent.com/THUDM/LongBench/main/LongBench/metrics.py",
+    "sha256": "e22e2a2662e0f7e683137fa3541f64edb6a801e9138d16d2f3459a6ab9941323",
+    "bytes": 5190
+  }
+}
